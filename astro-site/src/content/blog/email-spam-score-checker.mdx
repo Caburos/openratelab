@@ -1,0 +1,68 @@
+---
+title: "Email Spam Score Checker: What It Tests And What It Misses | OpenRateLab"
+description: "An email spam score checker reads your message and setup and ignores your sender reputation. Here is what it can tell you before you send and what it cannot."
+category: "DELIVERABILITY / CAMPAIGNS"
+excerpt: "A spam score can find broken links and missing authentication. It cannot see the reputation that decides inbox placement. Here is a better pre-send routine."
+readTime: "6 MIN READ"
+datePublished: 2026-12-03
+dateModified: 2026-12-03
+faq:
+  - question: "What is a good email spam score?"
+    answer: "There is no universal answer, because every email spam score checker uses its own rules and its own scale. On one tool a low number is good, on another a high number is good, and a 7 on one tool tells you nothing about a 7 on another. So we would not chase a target number. Read the tool's own explanation of its scale, then look at the specific issues it lists and fix the ones that describe a real fault, such as a broken link, a missing unsubscribe link, bad HTML or a sending domain without authentication. Treat flags about wording as suggestions worth reading. A clean result also does not promise inbox placement, because mailbox providers weigh sender reputation and recipient behavior heavily, and a checker outside their systems cannot see either one. A useful score is one that helps you find faults before a send, and the rest of your pre-send checks should cover everything it cannot see."
+  - question: "Can a spam score checker tell me if my email will land in spam?"
+    answer: "Not reliably. A checker inspects the message and some of the setup around it, such as authentication records and public blocklists, and then applies a set of rules. Mailbox providers such as Gmail and Outlook make their own decisions using their own systems, and they do not publish how those work. Their decisions lean on things a checker cannot see, including your history with their users, how recipients treat your mail, complaint and bounce patterns, and how your list was built. That is why a clean score and a spam folder can show up on the same send, and why a mediocre score from a minor cause can still reach the inbox on an engaged list. The closest thing to a real answer is observed behavior: where a test send lands in your own mailboxes, how bounces and complaints look after a send, and whether engagement holds up over several campaigns."
+  - question: "How do I stop my marketing emails from going to spam?"
+    answer: "Start with the foundations, because they carry more weight than any message tweak. Authenticate your sending domain with SPF, DKIM and DMARC. Email only people who clearly opted in, and avoid importing lists you cannot trace back to a real signup. Remove contacts who have not engaged for a long time, keep your sender name and address stable, and make the unsubscribe link easy to find so people use it instead of the spam button. Send at a pace your list can take, and warm up a new domain gradually instead of sending your full list on day one. Then watch real signals such as bounce rate, unsubscribe rate and engagement after each send. If those drop suddenly, diagnose the cause before sending again. The exact fixes depend on your account, which is why a review of authentication, list sources and flows usually finds the cause faster than guessing at copy."
+---
+
+An email spam score checker gives you a number before you press send, and it is tempting to treat that number as a verdict. It works better as a smoke alarm test. It tells you whether the message and its setup have obvious faults, and it says very little about whether Gmail or Outlook will put the email in the inbox.
+
+Below is what a spam score tool can check, what it cannot see, and the pre-send routine we would run instead of chasing a perfect score. None of this comes from a published benchmark. It is practice from building and auditing Klaviyo accounts. Tools differ in rules and scales, so we stay with what holds for the category and name no specific product.
+
+## What An Email Spam Score Checker Actually Tests
+
+A spam score checker tests the message and the setup around it: content, formatting, authentication and, in some tools, public blocklists. Most work by running your email through a set of rules and adding up the hits, so the score is a sum of flagged items.
+
+The usual checks fall into three groups:
+
+- **Content and structure.** Broken or mismatched links, very image-heavy layouts with little text, messy HTML, a missing plain text version and a missing unsubscribe link.
+- **Authentication.** Whether SPF, DKIM and DMARC records exist and line up with the domain in your From address.
+- **Reputation lookups.** Whether your sending domain or IP appears on public blocklists. It checks a public list and says nothing about how mailbox providers view you.
+
+Because each tool has its own rules and its own scale, a score from one tool cannot be compared with a score from another. Use one tool consistently if you use any, and read its list of findings instead of the headline number.
+
+## What No Spam Score Can See
+
+No spam score can see the things that decide most inbox placement: your sender reputation, how recipients have treated your earlier emails, and how your list was built. Mailbox providers decide with their own systems and publish none of the rules, so a tool outside those systems can only guess from the message.
+
+That gap explains two situations we see in audits. A clean score arrives with a spam folder placement, usually on a domain with a history of low engagement, complaints or bounces. The reverse also happens, where a message flagged for a minor cause, such as a long tracking link, reaches the inbox without trouble because the list is engaged and the domain has a steady record.
+
+If the real problem is reputation, the fixes live in your sending habits. Our guide to [SPF, DKIM and sender reputation for DTC brands](/blog/email-deliverability-guide-dtc) covers those habits in order.
+
+## Use An Email Spam Score Checker To Find Faults
+
+The best use of a spam score is to find faults you can fix in minutes. A broken link, a missing unsubscribe link, an unauthenticated domain or malformed HTML are all real problems, and a checker finds them faster than rereading the email.
+
+Flags about wording deserve a lighter touch. Single words rarely decide placement on their own, and rewriting good copy to satisfy a tool can cost you clicks without improving delivery. We would read the flag, ask whether a real subscriber would find the line confusing or pushy, and change it only if the answer is yes.
+
+## A Pre-Send Routine That Covers What The Score Misses
+
+A short routine covers what a score cannot, and most of it takes minutes. Here is the order we would use for a campaign.
+
+1. **Confirm authentication on the sending domain.** Check that SPF, DKIM and DMARC are in place and that your email platform shows the domain as verified. Labels and screens vary by version, so check the platform's own help pages for the current steps.
+2. **Send test emails to your own mailboxes.** Include the main providers your customers use, such as Gmail, Outlook and Yahoo, and open them on a phone. Look at where each one lands, how the layout renders and whether images and merge tags appear correctly.
+3. **Click every link in the test.** Confirm each one goes to the right page, carries the right tracking and loads quickly, and that the unsubscribe link works.
+4. **Stage unusual sends.** For a new template, a new sending domain or a large offer, send first to your most engaged segment, then check bounces, unsubscribes and complaints before sending to the rest.
+5. **Watch the real signals afterward.** Compare bounce rate, unsubscribe rate and engagement against your own recent sends. If they drop suddenly, work through our checklist for a [sudden drop in open rate](/blog/sudden-ctr-drop-inbox-placement) before sending again.
+
+A handful of test addresses is a small sample, enough to catch something badly wrong and too small to prove everything is fine. The staged send and the post-send numbers give you the evidence the score never could.
+
+## When Inbox Placement Testing Is Worth Adding
+
+Inbox placement testing tools send your message to a set of seed mailboxes and report where each one landed. That is more direct than a spam score, because it observes placement instead of predicting it.
+
+The limits matter. Seed mailboxes have no engagement history with your brand, so they behave differently from your real subscribers, and results can vary from one run to the next. In our experience these tools help most for comparisons, such as the same email before and after a change of sending domain or template. They help less for deciding whether a single send is safe.
+
+## Where To Go From Here
+
+A spam score is worth thirty seconds before a send and a poor guide to your overall deliverability. If your emails keep reaching spam or promotions despite clean checks, the cause usually sits in authentication, list sources, sending pattern or engagement, and the copy is a less common cause. If you would like a second pair of eyes on your account, you can [book a free audit](/#contact) and we will look at the setup behind your sends.
