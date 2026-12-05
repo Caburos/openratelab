@@ -1,0 +1,61 @@
+---
+title: "Add SMS To Klaviyo Flows: Which Ones First, Which To Skip | OpenRateLab"
+description: "Should you add SMS to Klaviyo flows? Start with a few time-sensitive ones, get consent right and test against an email-only group before you scale it."
+category: "KLAVIYO / SMS"
+excerpt: "SMS earns a place in a few time-sensitive flows and adds little in others. Here is where to start and how to tell if it added revenue."
+readTime: "6 MIN READ"
+datePublished: 2026-12-05
+dateModified: 2026-12-05
+faq:
+  - question: "Do you need separate consent to send SMS in Klaviyo?"
+    answer: "Yes, in practice you do. A subscriber who agreed to receive email has not agreed to receive text messages, and the two permissions are tracked separately. SMS consent has to be given explicitly, usually through a signup form or a keyword, with clear wording about what the person will receive and how often, plus a way to opt out. The rules differ by country and region, and they can carry real penalties, so we treat this as a question for your legal advisor and your platform's own documentation rather than something to settle from a blog post. The practical habit that holds up everywhere is to record where and when each person opted in, use consent wording that names your brand and the kind of messages, and never import phone numbers from a source that did not collect SMS permission. If your list came from older forms that only asked for an email address, those contacts are email subscribers only until they opt in to text messages through a fresh, clearly worded form."
+  - question: "Which Klaviyo flows should get an SMS step first?"
+    answer: "Start with the flows where timing matters and a short message can do the whole job. An abandoned cart flow is the usual first candidate, because the reminder is time sensitive and a text is easy to act on from a phone. A welcome message that confirms the person has joined the text list and delivers any promised code is the second, because it also shows people what they signed up for. If you run back in stock notifications, those suit SMS well for the same reason: the person asked for the alert and the moment passes quickly. After those, add one flow at a time and wait until you can read the result before adding the next. Flows that depend on longer storytelling, education or visual design, such as a full welcome series or a post purchase education sequence, usually stay stronger in email. The test for any flow is whether the message can be understood in two lines and one link."
+  - question: "How do you know if SMS is adding revenue or just taking credit from email?"
+    answer: "The reliable method is a holdout. For a set period, send a randomly chosen share of eligible people the email only version of the flow and the rest the email plus SMS version, then compare revenue per recipient between the two groups once the flow has had enough time to complete. If both groups buy at a similar rate, the text is claiming credit for orders that email would have won anyway. If the SMS group buys more, the difference is the real contribution, and you can weigh it against the cost of the messages and the unsubscribes it caused. Without a holdout, the dashboards for the two channels can each show the same order, so both look better than they are. Setting an explicit attribution window and a rule for which channel gets credit when both touched an order keeps reporting consistent, and the holdout tells you whether the channel earns its cost. Run the test long enough that the result does not rest on a handful of orders."
+---
+
+Adding SMS to Klaviyo flows works best as a small second step after email is solid: a few time-sensitive flows, clear consent, and a test against an email-only group. SMS is a different channel from email, with its own permission rules, a higher cost per message and a more personal feel.
+
+Below is where we would start, where SMS tends to add little, how to write a text that earns its place, and how to measure whether it paid for itself. None of this is a benchmark. It is practice from building and auditing Klaviyo accounts, and labels and settings vary by plan and version, so check your platform's help pages for exact steps.
+
+## Get Consent Right Before You Add SMS To Klaviyo Flows
+
+SMS needs its own opt-in, and email consent does not carry over. Someone who gave you an email address for a welcome offer has not agreed to receive texts, and the rules for text messaging differ by country and region.
+
+We treat this as a legal question and leave the specifics to your advisor and your platform's documentation. The habits that hold up everywhere are simple. Use a form with clear wording that names your brand and the kind of messages. Record where and when each person opted in. Make the opt-out obvious in every message. Never import phone numbers from a source that did not collect text permission. Phone fields belong on a form where the offer is clear, so people know why you are asking.
+
+## Which Flows Suit SMS First
+
+The flows that suit SMS first are the time-sensitive ones that a short message can finish. A text is read quickly, and it works when the whole message fits in two lines and one link.
+
+- **Abandoned cart.** The reminder loses value by the hour, and a text is easy to act on from a phone. Keep the email flow as the base and add the text as a later step, so people who are already back on the site do not get both at once. Our guide to [abandoned cart flows in Klaviyo](/blog/klaviyo-abandoned-cart-flow) covers the email structure it should sit on top of.
+- **A welcome text that confirms the signup.** It tells people what they joined, delivers any promised code and sets expectations for frequency.
+- **Back in stock alerts, if you run them.** The person asked for the alert, and the moment passes quickly.
+
+Add one flow at a time and wait until you can read the result before adding the next. Flows built on longer storytelling, education or visual design, such as a full welcome series or a post-purchase education sequence, usually stay stronger in email.
+
+## Where SMS Usually Adds Little
+
+SMS adds little where the message is low urgency, long or aimed at people who have already drifted. Browse abandonment is a common example. A text about a product someone merely looked at can feel intrusive, and the email version already does the job with less friction.
+
+Win-back flows are another weak fit for a first test. The people in them have stopped engaging, a text costs more per message than an email, and a message from an unfamiliar number to someone who has gone quiet is a quick route to an unsubscribe. Newsletter-style content belongs in email for the same reason, since a text is a poor vehicle for anything that needs more than a few lines. Hold these back until the first flows are proven.
+
+## How To Write A Text That Earns Its Place
+
+A good text names the brand, says one thing and gives one link. Because it arrives in the same place as messages from friends, it has to be worth reading in a second or two.
+
+- **Say who you are.** Open with the brand name so the message is recognised.
+- **One point, one link.** Resist adding a second offer or a second button.
+- **Keep it short.** Longer messages can be split into several parts and billed as more than one message on some platforms, so check how yours counts.
+- **Include the opt-out wording** your platform requires.
+- **Respect quiet hours.** Check your platform's quiet hours or sending window settings, and keep texts to times your customers would not mind receiving them.
+- **Send far less often than email.** A phone is personal, and frequency that email can absorb can read as too much by text.
+
+## How To Tell If SMS Added Revenue
+
+The reliable way to tell is an email-only holdout. For a set period, send a randomly chosen share of eligible people the email version of the flow and the rest the email plus SMS version. Compare revenue per recipient between the groups once the flow has had time to finish.
+
+Without a test, email and SMS can each claim credit for the same order, so both dashboards look better than they are. We cover that overlap in our post on [the Klaviyo limitations agencies work around](/blog/klaviyo-limitations-workarounds): set an explicit attribution window and a rule for which channel gets credit when both touched an order, and apply it every month. The holdout then answers the harder question of whether the channel earns its cost after message fees and unsubscribes.
+
+If your flows need a second look before you add another channel, [book a free audit](/#contact) and we will check where the current ones leave revenue behind.
