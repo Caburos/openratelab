@@ -1,0 +1,61 @@
+---
+title: "Klaviyo Revenue Doesn't Match Shopify? How To Reconcile It | OpenRateLab"
+description: "Klaviyo revenue doesn't match Shopify or GA4? Each tool counts something different. Here is what each one measures and how to reconcile them."
+category: "KLAVIYO / REPORTING"
+excerpt: "Klaviyo, Shopify and GA4 give three different revenue numbers for email. Here is why they differ and how to read them without chasing a perfect match."
+readTime: "6 MIN READ"
+datePublished: 2026-12-06
+dateModified: 2026-12-06
+faq:
+  - question: "Why is Klaviyo revenue higher than Shopify's email revenue?"
+    answer: "Klaviyo counts an order as email revenue when it follows a message the customer engaged with inside an attribution window, even if email was only one of several things that brought them back. Shopify reports on the visit that led to the order, usually through the referrer or the tags on the link, and a session that arrived through a search, a direct visit or an ad later in the journey can take the credit instead. So Klaviyo's number answers which orders followed our messages, and Shopify's answers which visits did the buying. The gap widens when the attribution window is long, when opens count as well as clicks, and when a flow email and a campaign email both claim the same order. Neither tool is broken, because each one is measuring a different thing. The useful step is to find out which settings drive your gap and then watch whether the gap stays stable from month to month. Check the attribution window first, then whether opens count, then whether your links carry consistent tags, because those three explain most of the difference. Once you know them, you can describe the gap in one sentence and stop treating it as a mystery."
+  - question: "Which number should you trust for email revenue, Klaviyo or GA4?"
+    answer: "Treat each as the answer to its own question, and avoid picking one as the single truth. Klaviyo is the better view of what your messages are associated with, because it sees the sends, the clicks and the orders in one place. GA4 is the better view of how email sits alongside other channels, but its numbers depend on consent choices, browser settings, link tagging and the attribution model your property uses, so it often reads lower for email. For decisions about copy, timing and flows, Klaviyo's reporting is the practical working number. For decisions about budget across channels, compare email's share of total store revenue over time, and use a holdout test when you need to know how much revenue email created as opposed to touched. Whichever you choose, keep the settings fixed so each month's comparison stays fair. Changing the window or the tagging halfway through a quarter makes a trend look like a result when it is only a change in how you count, and that is the most common way teams end up arguing about numbers that never moved."
+  - question: "How do you reconcile Klaviyo and Shopify revenue each month?"
+    answer: "Start by writing down the rules you will use: one attribution window, whether opens count, and how you will treat orders touched by more than one message. Then pull the same date range from each tool. Take total store revenue from Shopify, Klaviyo's attributed revenue split between flows and campaigns, and the revenue GA4 shows for the email source and medium, provided your links carry consistent tags. Put the three side by side and record the gap as a percentage of total store revenue. Forcing the numbers to be equal is the wrong target. The aim is to see whether email's share of revenue is rising, flat or falling, and whether the gap between tools is steady. If the gap suddenly jumps, check for a changed setting, a new tagging problem, a consent banner change or a spike of automated clicks before concluding that performance moved. Keep a simple log of any change to the window, the tagging or the consent setup, with the date, so the next time a month looks odd you can match the jump to a change in how you count."
+---
+
+Klaviyo revenue doesn't match Shopify for almost every store, and the gap is usually normal. Klaviyo, Shopify and GA4 are each answering a different question, so they produce different numbers from the same orders.
+
+Below we cover what each tool counts, why Klaviyo usually reads highest, what makes Shopify and GA4 read lower, and a short monthly routine that turns three conflicting numbers into one story you can act on. Settings and labels vary by account and plan, so check each platform's help pages for exact paths.
+
+## Why Klaviyo Revenue Doesn't Match Shopify
+
+The three tools differ because they measure different events. Klaviyo links an order to a message the customer engaged with inside an attribution window. Shopify records every order and tells you which visit or referrer led to it. GA4 records sessions and applies its own attribution model on top.
+
+- **Klaviyo** asks whether the order followed an email or SMS interaction within the window set in your account. A customer who clicked a flow email on Monday and bought on Thursday after seeing an ad can still count as email revenue.
+- **Shopify** knows total sales precisely, since every order passes through it. Its view of channels depends on the referrer and on how links are tagged.
+- **GA4** depends on the browser being able to report the session, so consent choices, blockers and cross-device journeys all remove orders from the email line.
+
+Each of these is a partial view, and the sensible goal is a gap you can explain and that stays steady.
+
+## Why Klaviyo Usually Reads Higher
+
+Klaviyo reads higher because it credits email for orders that email influenced, whether or not email caused them. Several settings and behaviours widen the gap, and most of them are in your control.
+
+- **A long attribution window.** The longer the window after a click or open, the more orders get credited to email that the customer would have placed anyway.
+- **Opens counted as engagement.** If your attribution counts opens as well as clicks, remember that Apple Mail Privacy Protection can generate opens that no person made. Our post on [how much to trust open rate data](/blog/open-rate-data-accuracy) explains why.
+- **Automated clicks.** Security scanners can click links in a message before the customer sees it, which can start an attribution window with no human behind it.
+- **Double claims.** A flow email and a campaign email can both claim the same order. Our guide to [email revenue share](/blog/email-revenue-share-levers) shows how to deduplicate at the order level.
+
+## Why Shopify And GA4 Often Read Lower
+
+Shopify and GA4 read lower for email because they credit the visit that led to the order. A customer who opens an email, leaves, and returns later by searching for the brand shows up as a search or direct visit, and email gets nothing.
+
+Link tagging matters a great deal here. If links in some emails carry tags and others do not, GA4 splits the same channel across several lines. Consent banners and browser blockers remove a share of sessions entirely, and customers who browse on a phone and buy on a laptop break the trail. So the lower number is partly a measurement limit, and it is best read as a rough floor for email's influence, with Klaviyo's number as a rough ceiling.
+
+## A Monthly Routine To Reconcile The Numbers
+
+A short, fixed routine beats chasing a match. Use the same steps each month so the comparison stays fair.
+
+1. **Fix the rules.** Choose one attribution window and decide whether opens count. Write it down and leave it alone.
+2. **Tag links consistently.** Use one tagging pattern for every email and SMS link so GA4 groups them in one line.
+3. **Pull the same dates from all three tools.** Record total store revenue, Klaviyo attributed revenue split into flows and campaigns, and GA4 email revenue.
+4. **Calculate email's share of total store revenue.** Divide Klaviyo attributed revenue by total store revenue for the period, and record the gap to GA4 as well.
+5. **Watch the trend over time.** A steady gap with a rising share is good news. A sudden jump in the gap points to a changed setting, a tagging problem or a burst of automated clicks.
+
+## When You Need To Know What Email Actually Created
+
+If you need to know how much revenue email created, no attribution report can tell you, and a holdout can. Withhold a randomly chosen group from a flow or campaign for a set period and compare revenue per person with the group that received it. The difference is the contribution you can defend, and it settles most arguments about which tool to believe.
+
+If your reporting leaves you unsure whether email is carrying its weight, [book a free audit](/#contact) and we will go through your attribution settings and flows with you.
