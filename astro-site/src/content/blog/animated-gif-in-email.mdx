@@ -1,0 +1,77 @@
+---
+title: "Animated GIF In Email: What Works, What Breaks, And When To Skip It | OpenRateLab"
+description: "An animated GIF in email can lift attention, but some readers only see the first frame. Here is how to build one safely and test whether it earns its place."
+category: "EMAIL DESIGN / CREATIVE"
+excerpt: "Some of your subscribers will only ever see the first frame of your GIF. Here is how to build one that works either way, and how to test it."
+readTime: "6 MIN READ"
+datePublished: 2026-12-08
+dateModified: 2026-12-08
+faq:
+  - question: "Do animated GIFs work in all email clients?"
+    answer: "Most modern email clients play an animated GIF, but support is not universal, so you should plan for the clients that do not. Some older desktop versions of Outlook for Windows display only the first frame of the file, and any client that blocks images by default shows nothing until the reader allows them, or shows the alt text if you wrote it. Because you cannot know which of your subscribers use which client, the safe approach is to design the GIF so the first frame works as a complete static image on its own. Put the offer, the product or the key message in frame one, and treat the animation as an extra layer for the readers whose clients play it. Before you send, preview the email in the clients your list actually uses. Use the preview and test-send tools in your email platform, and a few seed accounts on different providers will tell you more than any chart. Check your own open and click reports by client if you have that data, and weight your testing toward the clients that make up most of your audience. If a client that matters to you shows only the first frame, rework frame one until it stands on its own."
+  - question: "How big can an email GIF be before it causes problems?"
+    answer: "There is no single safe number, and anyone quoting one as a hard rule is guessing, so treat any figure as a rule of thumb and test on your own list. The practical limit is how fast the image loads on a mobile connection, because a heavy file leaves a blank gap while the reader decides whether to keep scrolling. Many teams aim for around one megabyte or less, and lighter is better, but the right ceiling depends on your audience and where the GIF sits in the email. You control file weight through four levers: pixel dimensions, frame count, colour palette and loop length. Export at the width it will actually display, cut frames that add nothing, reduce the number of colours, and loop a few times instead of forever if the motion allows it. Also check any upload size limits in your email platform's current help pages instead of assuming. After sending, compare click rate and revenue per recipient against a static version, because a GIF that loads slowly can cost you the engagement it was meant to create."
+  - question: "Should I use a GIF or a static image in my email?"
+    answer: "Use a static image by default and use a GIF only when motion shows something a still picture cannot. Good uses include showing how a product unfolds or changes, demonstrating a feature step by step, or revealing a few variants such as colours in sequence. Weak uses are decorative loops, sparkles and flashing banners, which add file weight and distraction without helping the reader decide. A useful check is to describe in one sentence what the motion adds, and if you cannot, a still image will do the same job faster. Do not assume a GIF lifts clicks, because the effect depends on the audience, the offer and the design around it. Run a Klaviyo A/B test with the GIF in one version and a static image in the other, hold everything else constant, and judge the result on clicks and revenue per recipient. Opens are a poor measure here, since Apple Mail Privacy Protection can register opens that no person made. If the GIF wins over several sends, keep using it, and if it ties, choose the lighter static file."
+---
+
+An animated GIF in email can draw the eye to a product or show a feature at work, but it is an image that some of your readers will see as a single still frame. Build it so the first frame carries the message, keep the file light, and test it against a static image before you assume it helps.
+
+Below we cover how email clients display GIFs, how to build one that holds up, what to check for accessibility and dark mode, and how to test the result in Klaviyo.
+
+## Animated GIF In Email: How Clients Display It
+
+Most modern email clients play an animated GIF, and some do not. Some older desktop versions of Outlook for Windows show only the first frame, and any client that blocks images by default shows nothing until the reader allows them.
+
+That leaves three situations your GIF has to survive:
+
+- **The animation plays.** The reader sees what you designed.
+- **Only frame one shows.** The reader sees a still image, so it has to make sense alone.
+- **The image is blocked.** The reader sees the alt text and a gap where the image should be.
+
+If your GIF only works in the first situation, part of your list gets a broken or empty block. The fix is design discipline: put the offer, product or key message in the first frame, and write alt text that states what the GIF shows. Treat the animation as a bonus for the clients that play it.
+
+## Keep The File Light
+
+A heavy GIF loads slowly, and on a mobile connection that leaves a blank space where your hero image should be. There is no single size that is safe for every list, so treat any figure as a rule of thumb. Many teams aim for around one megabyte or less, and lighter is better.
+
+Four levers control the weight:
+
+1. **Dimensions.** Export at the width the image will display in the email, and no wider.
+2. **Frame count.** Cut frames that add nothing. A few well chosen frames beat a smooth long clip.
+3. **Colour palette.** GIF supports a limited palette of up to 256 colours per frame, and fewer colours mean a smaller file.
+4. **Loop length.** A few loops, or one pass that settles on the final frame, can be lighter than endless motion.
+
+Check your email platform's current help pages for any upload limits before you build, because those can change.
+
+## Build It In A Safe Order
+
+Build the GIF from the still outwards, so the fallback is never an afterthought.
+
+1. **Decide the single message.** One GIF, one idea. If you need two, you probably need two emails or a static image and a GIF.
+2. **Design the first frame as a finished image.** It should hold the product, the offer or the headline.
+3. **Add motion that reveals or demonstrates.** A product turning, a feature step, or a sequence of variants.
+4. **Trim and export.** Reduce frames, colours and dimensions until the file is light but still clear.
+5. **Preview in real clients.** Look at it with images off, on mobile and on a desktop client, and read the alt text aloud.
+
+Most design and video tools can export an animated GIF, so what counts is designing the first frame well and watching the weight. For wider layout and copy guidance, see our post on [Klaviyo email design best practices](/blog/email-design-that-converts).
+
+## Accessibility And Dark Mode
+
+Write alt text that describes what the GIF shows and why it matters, for example the product and the offer, because screen readers and blocked images both rely on it. Avoid alt text that repeats the file name.
+
+Avoid rapid flashing. Accessibility guidance such as WCAG sets limits on how often content can flash per second, because fast flashes can harm some readers, so keep any contrast changes slow and gentle.
+
+Be careful with transparent backgrounds. A GIF with a transparent edge can look jagged on a dark background when an email client applies dark mode. A solid background colour that matches the design is safer, and you should preview the email in dark mode before sending.
+
+## Test It Against A Static Image
+
+Whether a GIF earns its place is a question for your own list, so test it. In Klaviyo, set up an A/B test with the GIF in one version and a static image in the other, and keep the subject line, offer, layout and send time the same.
+
+Judge the result on clicks and revenue per recipient. Opens are a weak signal here because Apple Mail Privacy Protection can register opens nobody made. Our guide to [running a Klaviyo A/B test you can trust](/blog/klaviyo-ab-testing) covers sample size and how to read a result without fooling yourself. If the GIF wins across several sends, keep it. If the two tie, choose the lighter static file.
+
+## When To Skip The GIF
+
+Skip it when the motion adds nothing, when the file would be heavy, or when your first frame cannot stand alone. A clean static image, or a video thumbnail with a play icon that links to a hosted video, can do the same job with fewer risks.
+
+If your emails look good but the numbers do not follow, the cause is often in the flows and the offer rather than the creative, and [a free audit](/#contact) is a quick way to find out.
