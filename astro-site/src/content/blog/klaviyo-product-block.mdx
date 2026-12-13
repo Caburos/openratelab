@@ -1,0 +1,74 @@
+---
+title: "Klaviyo Product Block: Manual, Dynamic Or Recommended? | OpenRateLab"
+description: "A Klaviyo product block can be set by hand, read from shopper activity or filled by a rule. Here is which type fits each email and how to test it."
+category: "KLAVIYO / DESIGN"
+excerpt: "Most product block problems come from choosing the wrong source for the email. Here is how to match the block to the flow and test it before it goes live."
+readTime: "6 MIN READ"
+datePublished: 2026-12-13
+dateModified: 2026-12-13
+faq:
+  - question: "What is the difference between a manual and a dynamic product block in Klaviyo?"
+    answer: "A manual block shows the products you pick yourself, and they stay the same for every recipient. A dynamic block fills itself when the email is sent, so the products can differ from one person to the next. Dynamic blocks come in two broad kinds. Some read the items attached to the event that started a flow, such as the items a shopper left in a cart. Others select from your catalog by a rule, for example best sellers, newest arrivals or recommendations based on browsing and purchase history. Use a manual block when you want full control, as with a launch or a hand-picked gift guide. Use an event-based block when the email is about something the shopper just did. Use a rule-based block when you want fresh suggestions without editing the email each time. Labels and available options vary by Klaviyo version and by which store integration you use, so check the names shown in your own editor before you plan a build around one of them."
+  - question: "Why is my Klaviyo product block empty or showing the wrong products?"
+    answer: "Start with the data behind the block, because that is where most of these problems begin. If the block is event-based, check that the trigger actually carries product details. Events from a standard store integration usually do, but a custom event or a form-based trigger may arrive with no items attached unless someone built that in. If the block is rule-based, check that your catalog is syncing and that the products you expect are active, in stock where that matters and have an image. A product with no image can leave a blank tile. Next, look at how you are previewing. A preview or test send may show sample items rather than a real shopper's, so a block can look right in a test and still fail live. Finally, confirm that the block type suits the email: an event-based block placed in a campaign has no event to read, so it has nothing to show. If the cause is still unclear, trigger the flow yourself with a real test order or cart and see what arrives."
+  - question: "Can I use a dynamic product block in a Klaviyo campaign?"
+    answer: "Yes, in the sense that a campaign can use blocks that fill from your catalog by a rule, such as best sellers, newest products or recommendations. What a campaign cannot do is read an event, because a campaign is sent to a segment on a date and has no single triggering action for each recipient. That means a block built to show what someone left in their cart belongs in a flow, while a roundup of popular items fits a campaign well. Before you rely on a rule-based block in a campaign, check what it does for people with little or no history, since a new subscriber has less to base a recommendation on. Many accounts handle this with a block that falls back to best sellers, or they use a manual block for the whole send. Exact options and labels depend on your Klaviyo version and store integration, so confirm them in the editor and send yourself a test."
+---
+
+A Klaviyo product block shows items from your store catalog inside an email, and the type you choose decides which items appear. Pick the type by asking where the products should come from: your own choice, the shopper's recent activity or a rule such as best sellers.
+
+Getting this wrong produces emails most of us have received, such as a cart reminder full of items the shopper never touched, a campaign that arrives with an empty grid or a post-purchase email that offers the jacket that was just bought. Below we cover the three types, which flows suit each one, what data the block depends on and a short test routine to run before anything goes live.
+
+## The Three Kinds Of Klaviyo Product Block
+
+Every product block fills its slots from one of three sources: a product you pick by hand, an event the shopper triggered or a rule that selects from your catalog. Labels and options vary by Klaviyo version and store integration, so match the idea below to the names you see in your editor.
+
+A manual block shows exactly the products you choose. It gives you full control and needs editing each time you want different items, which suits launches and hand-picked collections.
+
+An event-based block reads the items attached to the action that started a flow, such as what a shopper viewed, added to a cart or ordered. It only works where the trigger carries product details.
+
+A rule-based or recommended block picks items from your catalog by a rule, for example best sellers, newest arrivals or suggestions drawn from browsing and purchase history. It refreshes itself and works in both flows and campaigns.
+
+## Which Klaviyo Product Block Fits Which Email
+
+Match the block to the question the email is answering, and the choice usually becomes obvious.
+
+Cart and browse reminders are about a specific item, so they need an event-based block showing exactly what the shopper looked at or left behind. Our [abandoned cart flow guide](/blog/klaviyo-abandoned-cart-flow) explains why a reminder works best when it repeats the shopper's own choice and avoids new ones.
+
+Post-purchase emails should look forward. A shopper who just bought a jacket gains little from seeing the same jacket again, so use a rule-based block for related or popular items, or an event-based block only for emails about the order itself, such as care instructions or a reorder prompt.
+
+Welcome emails go to people with almost no history, so a manual block or a best sellers rule is the dependable choice. A recommendation has little to learn from yet.
+
+Win-back emails reach people whose activity is old, so a rule-based block of new arrivals or best sellers gives them a reason to look again.
+
+Campaigns have no triggering event, so they use manual blocks for a specific promotion and rule-based blocks for a roundup.
+
+## What Your Klaviyo Product Block Depends On
+
+A product block can only show what your catalog and events contain, so most blank or wrong blocks trace back to data. Check these before you blame the design.
+
+Catalog sync comes first. Titles, images, prices and links come from your store integration, so a paused sync or an inactive product leaves gaps. A product with no image can produce a blank tile.
+
+Event data comes next. Standard store events usually carry the items. A custom event, or one fired from a form, may arrive with none unless it was built to include them.
+
+Sold-out items and variants need a decision. Check what your block shows when an item is out of stock, and whether a particular size or colour is the one that displays.
+
+Price display deserves a look as well. Confirm which price shows when an item is on sale, because the block takes it from the catalog and you cannot fix it inside the email.
+
+## Layout Choices That Affect The Click
+
+The layout should make one next step obvious. For a reminder, show one item, or the few the shopper actually left behind, with a clear image, the title, the price and a single button. For recommendations, a small set of two to four items usually reads more clearly than a long grid, and each item gets a clear link on both the image and the title.
+
+Check how the block stacks on a phone, since a row of four can become a very long scroll. Our guide to [email design that converts](/blog/email-design-that-converts) covers the wider layout choices around the block.
+
+## How To Test A Klaviyo Product Block Before It Goes Live
+
+Test with a profile that has the right data, then test the cases where the data is missing. A block that looks perfect in a preview can still fail on a real shopper.
+
+1. Preview the email as a profile that has relevant activity, using the preview option in the editor (names vary by version).
+2. Send a test, and remember that a test send may show sample items instead of a real shopper's.
+3. Trigger the flow yourself with your own address and a real cart or order, then read what arrives.
+4. Test the empty case: a new profile with no history, an item that is sold out and a product with a missing image.
+5. Check every link, then view the email on a phone.
+
+If your flows need a second look, [book a free audit](/#contact) and we will go through your blocks and the data behind them.
