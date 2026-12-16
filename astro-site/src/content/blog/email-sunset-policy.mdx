@@ -1,0 +1,64 @@
+---
+title: "Email Sunset Policy: How Long To Keep Emailing Inactive Subscribers | OpenRateLab"
+description: "An email sunset policy sets how long inactive subscribers stay on your list. Here is how to define inactive, pick a window and test it in Klaviyo."
+category: "KLAVIYO / LIST MANAGEMENT"
+excerpt: "Most brands never decide how long a subscriber may ignore them. A written sunset rule with a tested window replaces guesswork."
+readTime: "6 MIN READ"
+datePublished: 2026-12-16
+dateModified: 2026-12-16
+faq:
+  - question: "How long should you keep emailing inactive subscribers?"
+    answer: "There is no universal number, because the right window depends on how often you send and how long your customers take to buy again. A brand that mails several times a week can reasonably call someone inactive after a few months of silence. A brand that sells a product people buy once or twice a year needs a much longer window, since a quiet profile may simply be waiting for the next purchase moment. Start from your own data. Look at how long your repeat customers typically wait between orders, and set the window comfortably longer than that gap. Then add your send frequency, because ninety days of silence means far more after sixty emails than after six. Treat the first number you choose as a hypothesis, not a fact. Apply it to a segment, run a last-chance sequence, and compare what happens against a holdout group that keeps receiving mail. That comparison, judged on revenue per recipient and complaints, tells you whether your window is too short or too long for your list."
+  - question: "Should you delete inactive subscribers or suppress them?"
+    answer: "Suppress them first, and delete only if you have a clear reason. Suppression stops you sending to the profile while keeping the history, so you can see that the person was once a customer, you avoid re-importing them by accident from an old file, and you can restore them if they come back through a new signup or a purchase. Deletion removes the record entirely, which can be right when privacy rules or a request from the person require it, but it also removes the data that tells you who you already tried to reach. Billing is worth checking before you decide, because platforms differ in how they count suppressed profiles, and labels and pricing rules vary by plan and version, so read the current documentation for your account. In most cases the cleaner move is to suppress from sending, keep the profile record, and review the suppressed group occasionally for people who have since bought or clicked from another channel."
+  - question: "Will removing inactive subscribers hurt revenue?"
+    answer: "It can, which is why the window should be tested before it becomes a rule. Subscribers who have gone quiet on email still sometimes buy, because people read a message on a phone, remember the brand later and purchase through the site. If your window is too short, you cut off those customers. If it is too long, you keep sending to people who will never respond, and that low engagement can weigh on how mailbox providers treat the rest of your mail. The way to find the balance is a controlled comparison. Take the group that meets your inactivity rule, send the last-chance sequence to everyone in it, then suppress the non-responders in one half and keep mailing the other half for a few more weeks. Compare revenue per recipient, spam complaints and unsubscribes between the two halves. If the half you kept mailing earns little and complains more, the window can shrink. If it earns real revenue, widen the window."
+---
+
+An email sunset policy is a written rule for when you stop emailing subscribers who never respond. It names the number of days of silence that count as inactive, what you send before you stop, and what happens to the profile afterwards. Most DTC brands have no such rule. The decision gets made late, usually after a drop in inbox placement, and it gets made by gut feel.
+
+A rule with a number is better, because a number can be tested and improved. Below we cover how to define inactive, how to choose the window, what the last email should do and how to check the result against revenue.
+
+## What An Email Sunset Policy Decides
+
+A sunset policy answers four questions in advance: who counts as inactive, how long they get, what you send as a last attempt, and whether the profile is suppressed or deleted afterwards. Writing these down turns list cleaning from a panicked one-off job into a routine.
+
+It also protects you from two opposite mistakes. One is mailing people who have ignored you for years, which weighs on engagement signals across your whole list. The other is cutting profiles so aggressively that you lose customers who read your email and buy a few months later.
+
+## Define Inactive Before You Pick A Number
+
+Define inactive using clicks and purchases, and treat opens as a weak extra signal. Apple Mail Privacy Protection can register opens automatically, so a profile can look active while nobody reads anything. Our piece on [open rate data accuracy](/blog/open-rate-data-accuracy) explains how that distorts reports.
+
+Automated clicks from security scanners can create the opposite problem, where a profile appears to click without any person involved. If you see clicks on every link within a second of delivery, check whether scanners are behind them before you count those profiles as engaged.
+
+A workable definition combines several facts. The profile has not placed an order in the window, has not clicked a link in the window, and was subscribed before the window began. That last condition matters, since new signups have not had time to respond, so leave them in your welcome flow until it finishes.
+
+## How To Choose The Window
+
+Set the window from two numbers: how often you send, and how long your customers normally take between purchases. The window should sit comfortably above your typical repurchase gap, and it should also reflect how many emails the person has actually received.
+
+Take a brand selling a consumable that people reorder every couple of months. It can set a shorter window than a brand selling furniture, where a customer might return once every few years. Applying the same rule to both would either cut the furniture buyers too early or keep the consumable's silent profiles far too long.
+
+Many brands also use two windows: a shorter one for subscribers who never bought, and a longer one for past customers. Someone who bought once has shown real interest, and a quiet spell from them means something different than silence from a person who only took a welcome discount code and never ordered.
+
+## The Last-Chance Email And What Happens Next
+
+Send a short final sequence that tells people you are about to stop and gives them an easy way to stay. One or two emails is usually enough. The first can offer something useful, such as the best of what they missed. The second should say plainly that you will stop emailing unless they click.
+
+Anyone who clicks or buys goes back to your normal sending. Everyone else is suppressed from marketing sends. Our guide to [email list hygiene in Klaviyo](/blog/email-list-hygiene-klaviyo) covers building the segments behind this, and Klaviyo's labels for suppression and engagement filters vary by version, so check the current help pages before you build.
+
+Suppress first and delete later only if you have a reason. A suppressed profile keeps its history and can come back if the person signs up again or buys.
+
+## Who To Exempt
+
+Some groups should sit outside the rule. Recent buyers are the clearest case, since an order in the window shows the relationship is alive even if they ignore every campaign. Transactional mail, such as order confirmations and shipping updates, follows different rules and keeps going regardless of marketing engagement.
+
+Consider exempting subscribers in an active flow, such as a post-purchase series, until it finishes. Review the exemptions each quarter so they do not grow into a loophole that swallows the policy.
+
+## How To Test The Window
+
+Split the group that meets your rule, run the last-chance sequence for all of it, then keep mailing one half and suppress the other. After a few weeks, compare revenue per recipient, unsubscribes and spam complaints between the halves.
+
+If the half you kept mailing earns almost nothing and complains more, shorten the window. If it earns meaningful revenue, lengthen it. Repeat the test after any large change in send frequency, because the right window moves with the number of emails people receive.
+
+If your list needs a second look before you set the rule, [book a free audit](/#contact).
