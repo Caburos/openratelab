@@ -1,0 +1,69 @@
+---
+title: "Email Automation Audit: Which Klaviyo Flows Are Worth Keeping | OpenRateLab"
+description: "An email automation audit shows which flows earn their place. Here is how to score each flow, sort it into keep, fix or retire, and switch one off safely."
+category: "KLAVIYO / FLOWS"
+excerpt: "Most accounts run at least one automation nobody can explain. A short review with three buckets shows which flows earn their place."
+readTime: "6 MIN READ"
+datePublished: 2026-12-17
+dateModified: 2026-12-17
+faq:
+  - question: "How often should you audit your email automations?"
+    answer: "Once a quarter is a sensible rhythm for most DTC brands, with an extra review after any big change such as a platform migration, a new product line or a shift in send volume. A quarter gives each flow enough sends to show a pattern, which matters because a single month can be distorted by a sale, a holiday or a deliverability dip. Keep the review short. Export the list of live flows, note the date each one was last edited, and score each against the same few measures every time so the numbers can be compared with the last review. The first audit takes the longest, because nobody has written down what each flow is for. After that it becomes a one-hour job. Write the outcome in a simple log with the flow name, the decision and the reason, so that whoever opens the account next knows why a flow was changed or paused and does not undo it by accident."
+  - question: "Is it safe to turn off an email automation that still earns revenue?"
+    answer: "Sometimes, but only after you know what the revenue really is. A flow can show attributed revenue because a customer who was going to buy anyway happened to open or click one of its emails shortly beforehand. If the flow also costs you in unsubscribes, complaints or a crowded inbox, the net effect may be negative even though the report looks healthy. The safe way to find out is a holdout. Keep the flow running for most of its audience and hold a small random share back, then compare orders per recipient over a few weeks. If the held-back group buys at roughly the same rate, the flow is claiming credit it has not earned. If the held-back group buys noticeably less, keep the flow and look for ways to improve it. Never delete a flow to test this idea, because deleting loses the copy, the logic and the history. Pause it, note the date and watch the account for a full purchase cycle."
+  - question: "What if two flows send to the same person at the same time?"
+    answer: "Overlap is one of the most common problems an audit turns up, and it usually happens because flows were built at different times by different people. A shopper can sit in a browse abandonment flow, an abandoned cart flow and a welcome series on the same day, which means several messages in a short window that all ask for the same purchase. Start by listing the trigger and the exit condition for each flow, then look for profiles that can meet two triggers at once. The fix is usually one of three things: add a filter so a profile that has entered a higher priority flow is skipped by the lower priority one, shorten the flows so they finish sooner, or merge two near duplicates into one stronger version. Check what your platform offers for message throttling too, since labels and defaults vary by version. Then watch unsubscribes and complaints on the affected flows for a few weeks to confirm the change helped."
+---
+
+An email automation audit is a scheduled review of every flow already running in an account, with one question per flow: has it earned its place? Most DTC accounts never run one. Flows get added in a busy week, keep sending for years, and eventually nobody can say what a particular automation is for.
+
+Below we cover what to measure for each flow, how to sort flows into keep, fix or retire, and how to switch one off without breaking anything. If you are still deciding which flows an account needs at all, [our guide to how many flows to run](/blog/how-many-flows-should-you-run) covers coverage. This post covers the flows you already have.
+
+## Why Automations Pile Up And Rarely Get Reviewed
+
+Automations pile up because adding one is a visible task and removing one is not. A new flow gets a launch and a test send. A flow that has quietly stopped working gets nothing, because it still sends and the account total still looks fine.
+
+Each flow was sensible when it was built. A seasonal flow outlived its season, an offer flow outlived the offer, and a segment drifted away from the audience it was meant to reach. None of these breaks anything loudly, so none of them gets fixed.
+
+## What To Measure For Each Automation
+
+Measure each flow on revenue per recipient, unsubscribes and complaints, and how much of the audience it touches. Total attributed revenue alone rewards the flows with the biggest audience and hides the ones that work hardest per person.
+
+Revenue per recipient is the number that compares a small flow with a large one fairly. Divide the revenue the flow is credited with by the number of people who received it, over the same period for every flow. Next to that, record the unsubscribe rate and complaint rate. A flow with healthy revenue and a high unsubscribe rate is spending the list to earn it.
+
+Then record reach: how many people enter the flow in a quarter. A flow that only a handful of people reach cannot move the account, however well it performs. Every figure here is attributed by your platform, and the reports in your stack rarely agree, as we explain in our post on [why Klaviyo revenue does not match Shopify](/blog/klaviyo-revenue-doesnt-match-shopify). Use the numbers to rank flows against each other, and treat any single figure as approximate.
+
+## Sort Each Flow Into Keep, Fix Or Retire
+
+Give every flow one of three labels, and write the reason next to it. Three buckets force a decision, where a long list of observations does not.
+
+**Keep** applies to a flow with healthy revenue per recipient, low unsubscribes and a clear job. Leave it alone, since every edit makes the next quarter harder to compare with the last.
+
+**Fix** applies to a flow whose job is clear and still needed, but whose results lag. Common causes are stale copy, a wrong delay, a trigger that fires too broadly or a segment that has drifted. Change one thing at a time and give the change a few weeks, so the result has a cause you can name. Treat each change as a small test with a before and after you can compare.
+
+**Retire** applies to a flow with no clear job, a job another flow already does, or results that stay poor after a fix. A flow built for an offer that ended, a duplicate of a better flow, or a sequence that mostly produces unsubscribes all belong here.
+
+## Look For Overlap Between Flows
+
+Overlap is where an audit tends to find the most value. A shopper who browses, adds to cart and has just joined the list can be eligible for three flows on the same day, and receives several messages that all want the same order.
+
+For each flow, write down its trigger and its exit condition in plain words, then look for profiles that can meet two triggers at once. The usual remedies are a filter that skips a lower priority flow when a higher priority one is active, shorter flows that end sooner, or merging two near duplicates into one stronger version. Labels and options for this differ between Klaviyo versions, so check the current documentation for your account.
+
+## Retire A Flow Safely
+
+Retire a flow by pausing it, writing down the date and watching the account before you remove anything. Pausing can be undone in a minute, while deleting removes the copy, the logic and the history that would let you restore a flow if the audit got it wrong.
+
+A short routine keeps this safe:
+
+- Note the flow's trigger, its purpose and its recent numbers in your audit log before you touch it.
+- Check whether any other flow, segment or report depends on it, such as a segment built from "received this email" conditions.
+- Pause it and watch overall revenue per recipient and unsubscribes for a full purchase cycle.
+- If nothing moves, archive it. If revenue per recipient falls and stays down, switch it back on and mark the flow as a keep or a fix.
+
+When the answer is unclear, a holdout settles it. Hold a small random share of the audience out of the flow and compare orders per recipient with the group that received it. The same holdout logic works for judging an added channel such as SMS.
+
+## Make The Email Automation Audit A Quarterly Habit
+
+Put the review in the calendar once a quarter, score the same measures each time and keep the log in one place.
+
+Over a year the log shows which kinds of automation keep earning their place and which keep ending up in the retire bucket. If your flows need a second look from someone who has done this across many accounts, [book a free audit](/#contact).
