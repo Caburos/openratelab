@@ -1,0 +1,71 @@
+---
+title: "Klaviyo Email Templates: How To Build A Reusable System | OpenRateLab"
+description: "Klaviyo email templates save time when they work as a small system. Here is how to set up a base layout, a few template types, shared blocks and testing."
+category: "KLAVIYO / DESIGN"
+excerpt: "Most accounts keep a folder of old campaigns and call it a template library. A small, maintained system makes every send faster and safer."
+readTime: "6 MIN READ"
+datePublished: 2026-12-18
+dateModified: 2026-12-18
+faq:
+  - question: "How many Klaviyo email templates does a DTC brand actually need?"
+    answer: "Most DTC brands run well on three to five templates. A standard campaign template covers the weekly promotional or editorial send. A product-led template carries a grid or a single hero product. A light, plain-looking template suits personal-style messages and replies to customers. A flow template, with a simpler header and the same footer, covers automations. Add a fifth only if a real, repeating need exists, such as a long-form newsletter. The temptation is to build a new template for every idea, and that is how libraries grow to forty items nobody trusts. Every extra template is one more thing to test after a change, one more place a broken footer can hide and one more choice for whoever builds the next email. If two templates differ only by a background color, merge them and use a setting or a block to handle the difference. Review the list each quarter and retire whatever has not been used."
+  - question: "Should you build Klaviyo templates with the drag and drop editor or custom HTML?"
+    answer: "For most teams the drag and drop editor is the better base, because anyone on the team can change copy, swap an image or reorder a section without breaking the layout. Custom HTML makes sense when the design needs something the editor cannot produce, when a developer owns the code and tests it carefully, or when the brand has a fixed system it must follow exactly. The cost of custom HTML is maintenance. Every edit needs someone who can read the code, and a small mistake can break rendering in some email apps while looking fine in the one you tested. A common middle path is a drag and drop base for the layout, with a few well-tested custom HTML blocks for the pieces that need them. Whichever route you take, send tests to several email apps and to a phone before the template goes into use, and write down who is allowed to change it."
+  - question: "What happens to live emails when you edit a shared block in Klaviyo?"
+    answer: "A shared block, which Klaviyo has offered under names such as universal content (labels vary by version), is built so that one edit updates every email that uses it. That is the point, and it is also the risk. If you change the footer block on a Monday afternoon, the new version can reach campaigns scheduled for later in the week and flows that send around the clock, including emails nobody is watching. A typo or a broken link goes everywhere at once. Treat edits to shared blocks like edits to a live flow. Make the change when few sends are scheduled, check where the block is used, send yourself a test of at least one campaign and one flow email that carry it, and keep a note of what changed and when. If the platform lets you duplicate the block and swap it in gradually, do that for large changes."
+---
+
+Klaviyo email templates work best as a small, maintained system. Most accounts have a folder of old campaigns instead, and every new email starts by duplicating whichever one looks closest. That habit carries last month's footer, last month's broken link and last month's spacing quirks into everything that follows.
+
+Below we cover how to set up a base layout, how many template types to keep, how to use shared blocks without causing a mess, and how to test before anything goes live. If you want the wider picture of how an email travels from brief to send, [our email production workflow guide](/blog/email-production-workflow) covers the stages. This post covers the building blocks those stages depend on.
+
+## Why A Duplicated Campaign Is A Poor Starting Point
+
+A duplicated campaign is a poor base because it carries everything the last email had, including the parts nobody remembers adding. Old promo banners, out of date links, a hidden block that no longer renders and a preview text line from a different offer all travel along quietly.
+
+A template starts clean by design. It holds the parts that should be identical in every email and leaves the rest empty. The first email built from it takes a little longer. Every email after that takes less time and has fewer places for an error to hide.
+
+## Start With One Base Layout
+
+Build one base layout first, and make every other template a variation of it. The base layout fixes the decisions that should never change from send to send: the content width, the fonts, the colors, the logo, the footer, the unsubscribe and address text, and a sensible default for preview text.
+
+Keep it light. A base layout with heavy images in every section makes every email slow to load on a phone and harder to read with images switched off. We go into layout and image weight in our post on [Klaviyo email design best practices](/blog/email-design-that-converts), and the same advice applies here: a template should still make sense if you strip the images out.
+
+Write the rules down in a short page that sits next to the template. Hex codes, button style, spacing and the one font stack you use take a few lines, and they stop each new builder from improvising.
+
+## Keep Three To Five Klaviyo Email Templates
+
+Three to five template types cover almost every DTC brand. More than that, and the library becomes something nobody trusts.
+
+A workable set looks like this:
+
+- **Standard campaign:** header, one hero section, copy, one main button, footer.
+- **Product-led:** a hero plus a product grid or a single featured product.
+- **Light and plain:** minimal styling, for messages meant to read like a note from a person.
+- **Flow template:** the same footer and colors, with a simpler header for automated messages.
+
+Give each one a clear job and say which job in its name. If a new idea does not fit any of them, check whether it needs a new template or only a new block inside an existing one. When a layout includes product content, test the empty and sold-out cases too, as we describe in our guide to [choosing a Klaviyo product block](/blog/klaviyo-product-block).
+
+## Use Shared Blocks For What Changes Everywhere
+
+Shared blocks suit the parts of an email that change across the whole account at once, such as the footer, a shipping banner or a legal line. Klaviyo supports reusable content blocks, and the feature has gone by names such as universal content, so check the label in your version. You edit the block once, and every email that uses it picks up the change.
+
+That strength has a cost. A shared block touches every campaign scheduled for later and every live flow, including emails nobody is watching. Before you edit one, find where it is used, make the change when few sends are queued, and send a test of at least one campaign and one flow email that carry it. A mistake in a shared block reaches the whole account in one go, so it deserves the same care as an edit to a live flow.
+
+## Name, Own And Retire Your Templates
+
+A template library stays useful only when someone owns it. Use a naming pattern that tells a builder what a template is for and when it was last reviewed, for example the template type, the version and the review date. Name one person as the owner, even in a small team.
+
+Then retire what you do not use. A template untouched for a full quarter is a candidate for archiving. Archive instead of deleting, so you can bring it back if it turns out to matter.
+
+## Test The Template Before It Goes Into Use
+
+Test every new or edited template before anyone builds a real email from it. A short routine catches most problems:
+
+- Send a test to at least two email apps and one phone.
+- Check the layout with images switched off.
+- Click every link, including the footer and the unsubscribe link.
+- Read the preview text in the inbox, not only in the editor.
+- Check that dynamic parts, such as a product block, behave when data is missing.
+
+Treat the template like any other piece of the account that can fail quietly. If your current setup feels fragile and you would like a second pair of eyes on it, [book a free audit](/#contact) and we will look at how your templates are built.
