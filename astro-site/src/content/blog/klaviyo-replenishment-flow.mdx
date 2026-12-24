@@ -1,0 +1,68 @@
+---
+title: "Klaviyo Replenishment Flow: How To Time The Reorder Reminder | OpenRateLab"
+description: "A Klaviyo replenishment flow reminds customers to reorder before a product runs out. Here is how to find the right timing, filters and what to measure."
+category: "KLAVIYO / FLOWS"
+excerpt: "Most reorder reminders go out on a guess. Here is how to build a Klaviyo replenishment flow around how long your product actually lasts."
+readTime: "6 MIN READ"
+datePublished: 2026-12-24
+dateModified: 2026-12-24
+faq:
+  - question: "How long after purchase should a replenishment email be sent?"
+    answer: "Send the first reminder shortly before the product is likely to run out, which means the delay depends on your product and your customers. Start with your own order data. Look at customers who bought the same item twice and measure the number of days between the two orders. The middle of that range tells you how long the product tends to last in practice, and it is usually a better guide than the pack size printed on the label. Set the first reminder somewhat before that point, so the customer has time to order and receive the product before the old one is gone. Add a second, shorter reminder after the typical gap has passed for customers who have not reordered. If you have very little reorder history, begin with a reasonable estimate from the product itself, run it for a few weeks and adjust as real orders arrive. Treat the first delay as a starting hypothesis and revisit it every quarter, because buying habits shift with seasons, promotions and changes to the product."
+  - question: "Should a replenishment flow include a discount?"
+    answer: "Not by default. Many customers on a reorder cycle will buy again without any incentive, and a discount sent to all of them gives away margin you did not need to give. A reminder with a clear one-click path back to the same product often does the job. If you want to test an incentive, hold it back for the second reminder and send it only to people who ignored the first one. Better still, compare a version with an offer against a version without it, and judge the result on revenue per recipient after the discount, since order count alone can mislead. An offer can lift the order count and still lower total profit. Free shipping, a subscribe and save option or a bundle can be gentler levers than a percentage off, depending on your margins. Whatever you try, change one thing at a time and keep a small holdout group, so you can tell what the flow itself added from what customers would have bought anyway."
+---
+
+A Klaviyo replenishment flow reminds customers to reorder a product shortly before they run out of it. It suits any brand that sells something customers use up, such as skincare, supplements, coffee, pet food or refillable household items. Done well, it brings back repeat revenue from people who already like the product and simply forgot to restock.
+
+Most brands build it on a guess, such as an email 30 days after purchase. Below we cover how to find the real reorder gap in your data, how to set up the trigger and filters, what the emails should say and how to measure whether the flow is earning its place.
+
+## What A Replenishment Flow Does That Post-Purchase Emails Do Not
+
+A replenishment flow targets the moment a customer is about to need the product again, while a post-purchase flow handles the weeks right after the order. Our guide to [post-purchase flows in Klaviyo](/blog/klaviyo-post-purchase-flow) covers thank-you, usage and review emails. Replenishment sits later in the life of an order and works on a different clock, one set by how fast the customer uses the product.
+
+That is why it deserves its own flow. If it shares a delay with the rest of the post-purchase sequence, it ends up either too early to be useful or so late that the customer has already bought from someone else.
+
+## Find Your Real Reorder Gap First
+
+Your own order data gives the right delay, and the product label does not. Pull customers who bought the same product at least twice and calculate the days between the first and second order. Look at the whole spread of gaps as well as the average. A tight cluster means a predictable cycle, and a wide spread suggests you need to segment by product size or customer type.
+
+Check each product separately where you can. A 30-day supply and a 90-day supply should not share a timer. If a product has too few repeat buyers to show a pattern, begin with an estimate based on how long one unit lasts at normal use, label it as a guess in your notes and revisit it once real reorders come in.
+
+## Set The Trigger And The Timing
+
+Trigger the flow from the order event, then wait until shortly before the expected run-out date. Many brands trigger on fulfilled order instead of placed order, so the timer starts when the product is in the customer's hands. Trigger names and options vary by Klaviyo version, so check what your account offers.
+
+A simple structure works well:
+
+1. A first reminder somewhat before the typical reorder gap.
+2. A second reminder after the typical gap has passed, for customers who have not reordered.
+3. A final, short nudge if your data shows late reorders are common.
+
+Stop there. A replenishment flow that keeps going turns a helpful reminder into noise, and customers who skip two reminders have told you something. Those who go quiet after the sequence belong in your [win-back flow](/blog/klaviyo-win-back-flow).
+
+## Filters And Exits That Protect The Customer Experience
+
+The worst replenishment email is the one that arrives after the customer already reordered. Add a flow filter or exit condition so anyone who placed a new order for that product leaves the flow, and check that the rule works for orders placed through other channels too.
+
+Other filters worth setting:
+
+- Limit the flow to products that are actually consumable, since a reminder to reorder a one-off item feels odd.
+- Split by product where the cycles differ, so each timer fits its own product.
+- Handle one-time gift purchases separately if you can identify them, because a gift buyer may not use the product at all.
+
+These rules draw on the same thinking as a good [segmentation strategy](/blog/klaviyo-segmentation-strategy): the more the message matches what the customer actually bought, the more useful it feels.
+
+## What The Reminder Email Should Say
+
+Keep the replenishment email short, specific and easy to act on. Name the product, say roughly when they bought it and give one button that takes them to a reorder page or pre-filled cart. A line about how long the product usually lasts shows you are paying attention without sounding pushy.
+
+Leave out the generic brand story and the long product description, because the customer already knows the product. Avoid claims about how much of the product is left, since you cannot see how they use it. If you mention a subscription option, present it as a convenience and let the customer choose.
+
+## How To Judge Whether It Works
+
+Judge the flow on revenue per recipient and reorder rate against a holdout group, and avoid reading attributed revenue on its own. Customers on a reorder cycle often come back anyway, so a flow can look strong in the report while adding little beyond what would have happened without it.
+
+Keep a small group of eligible customers out of the flow for a few weeks and compare their reorder rate with the group that received the reminders. Also watch unsubscribes and complaints on these emails. If the numbers are healthy, tune the delay. If the lift is small, the timing is likely off, which is the first thing to revisit.
+
+If your reorder timing needs a second look, [book a free audit](/#contact) and we will review your flows with you.
