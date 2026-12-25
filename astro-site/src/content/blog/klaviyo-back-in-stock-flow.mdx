@@ -1,0 +1,64 @@
+---
+title: "Klaviyo Back In Stock Flow: Who To Alert And When | OpenRateLab"
+description: "A Klaviyo back in stock flow alerts customers who asked about a sold-out item. Here is who should get it, how to time it and what to measure."
+category: "KLAVIYO / FLOWS"
+excerpt: "A back-in-stock alert is the one email a customer asked for. Here is how to build a Klaviyo flow that sends it fast, to the right people, for the right variant."
+readTime: "6 MIN READ"
+datePublished: 2026-12-25
+dateModified: 2026-12-25
+faq:
+  - question: "Who should receive a back-in-stock email in Klaviyo?"
+    answer: "Send it to people who actively asked for the alert, such as customers who clicked a notify-me button on that exact product or variant. They gave a clear signal, and the email answers a request. Be much more careful with people who only viewed the product. A viewer is a weaker signal, and mailing every viewer of a returning item can feel like noise, especially if your browse abandonment flow has already contacted them. If you do want to include viewers, treat them as a separate, smaller test and keep them out of the main sequence. Also check consent before anything else. Someone who requested an alert but never agreed to marketing email may need a one-off, transactional-style message, and the rules differ by region, so confirm yours with whoever handles compliance for your brand. Finally, exclude anyone who already bought the item since asking, so nobody receives an alert for something they now own."
+  - question: "How fast should a back-in-stock email go out after the item returns?"
+    answer: "As fast as your setup allows, because the value of the alert fades with every hour of delay. Customers who asked for it are often watching for the item, and a popular product can sell through again quickly. Aim for the email to leave soon after the stock sync registers the restock, and test the whole path end to end before you rely on it: restock a test item, confirm the trigger fires, and time how long the email takes to arrive. Be aware that a slow inventory sync is a common reason alerts feel late, and that is a data problem to fix upstream rather than something an email delay can solve. Avoid adding an artificial wait unless you have a reason, such as waiting for enough stock to build up so the alert does not go out for two units. In that case, set a minimum stock threshold on the trigger or filter instead, if your setup supports it."
+  - question: "Is a back-in-stock flow worth building for a small DTC brand?"
+    answer: "Usually yes, if you restock products that sell out, because it is a short flow with a clear job and little ongoing effort. It does not need a large list, since the audience is made up of people who already raised their hand. The real question is whether you can keep inventory data accurate enough to trigger it reliably. If your stock counts are often wrong, the flow will send alerts for items that are not really available, and that costs trust. Start with one flow, one email and one short follow-up, then watch revenue per recipient, unsubscribes and how often alerted customers find the item already gone. If those numbers look healthy, extend it to more products or add an SMS alert for customers who opted in to texts. If they look poor, fix the inventory feed before adding anything else. Either way, test the flow with a real restock before the busy season, so the first live alert is not also your first test."
+---
+
+A Klaviyo back in stock flow emails customers who asked to be told when a sold-out product returns. It is one of the few emails where the customer started the conversation, which changes how you should build it. The job is to be fast, accurate and restrained, and the persuasion can stay light because the customer already wants the product.
+
+Brands often treat it as an afterthought, switched on once and never checked. Below we cover who should get the alert, how to handle variants and inventory, how to time and sequence the emails and how to tell whether the flow is earning its place.
+
+## What A Klaviyo Back In Stock Flow Does That Abandoned Cart Does Not
+
+A back-in-stock flow answers a request, while an abandoned cart flow chases a hesitation. The customer in a cart flow started to buy and stopped. The customer in a back-in-stock flow tried to buy something you could not sell them, and told you they would come back. That is a stronger signal than most flows ever get.
+
+It also differs from browse abandonment. Our guide on [browse abandonment overlapping with cart abandonment](/blog/browse-abandonment-flow-overlap) covers how to keep those flows from stepping on each other, and the same care applies here. A person should not get a browse reminder and a restock alert for the same item on the same day.
+
+## Alert The People Who Asked
+
+The audience for a Klaviyo back in stock flow should be people who requested the alert. Everyone who merely viewed the product is a weaker audience. A notify-me button or form on the product page gives you that signal. The way Klaviyo handles this varies by version and by store platform, so check what your account and store connection offer and what they need, such as a catalog or inventory sync.
+
+Keep consent in view. Someone who asked for an alert may not have agreed to ongoing marketing email, and the right handling depends on where your customers are. Confirm your approach with whoever owns compliance for the brand.
+
+## Get The Variant And The Inventory Right
+
+The alert must match the exact size, colour or pack the customer asked about. A customer who wanted a medium and receives an alert when only a large returns will feel misled. Check how your setup tracks variants and test with a real product before launch.
+
+Inventory accuracy matters just as much. If your stock data lags, the email goes out while the item is still unavailable or already gone, and the customer clicks through to a dead end. Our overview of [email flows in Klaviyo](/blog/klaviyo-email-flows-guide) lists back in stock among the triggers that depend on clean product data, and this is the reason. Fix the feed first and the flow second.
+
+## Timing And Sequence
+
+Send one alert quickly, add one short follow-up only if stock remains, and let anyone who buys leave the flow. Speed is the main lever. A popular item can sell out again within hours, so a slow alert wastes the request.
+
+A simple structure:
+
+1. The alert, sent soon after the restock registers.
+2. One reminder a day or two later for people who did not click, only if the item is still available.
+3. An exit for anyone who purchased, so nobody gets a reminder for something they own.
+
+If you also use text messages, a restock alert is a natural fit for SMS where the customer has opted in to texts.
+
+## What The Email Should Say
+
+Keep it short and put the product first. Name the exact item and variant, show one clear image and give a single button to the product page. The customer asked for this, so skip the long pitch.
+
+Be careful with scarcity. A line like "only a few left" is only safe if it is true and you can verify it in real time. Invented urgency carries real risk, so only state what you can prove. If stock is genuinely limited, say so plainly. If you cannot confirm the count, leave it out.
+
+## How To Judge Whether It Works
+
+Judge the flow on revenue per recipient, conversion from alert to purchase and how often customers find the item still available when they click. Open rate tells you little here, because the audience is already interested. Watch unsubscribes and complaints too, since a flow that alerts the wrong people will show up there first.
+
+Where you can, keep a small group out of the flow for a few weeks and compare their purchase rate with the alerted group. Customers who requested an item may buy it anyway when they next check the site, so attributed revenue alone can flatter the result.
+
+If your flows need a second look, [book a free audit](/#contact) and we will go through them with you.
