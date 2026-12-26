@@ -1,0 +1,60 @@
+---
+title: "Mailchimp To Klaviyo Migration: What To Move And What To Rebuild | OpenRateLab"
+description: "A Mailchimp to Klaviyo migration is more than a list export. Here is what to move, what to rebuild and how to switch without hurting deliverability."
+category: "KLAVIYO / PLATFORM"
+excerpt: "Contacts move in an afternoon. Flows, sending reputation and revenue take longer. Here is how to plan a Mailchimp to Klaviyo migration that does not drop sales."
+readTime: "7 MIN READ"
+datePublished: 2026-12-26
+dateModified: 2026-12-26
+faq:
+  - question: "How long does a Mailchimp to Klaviyo migration take?"
+    answer: "The list export and import can be done in a day, but a full migration usually runs for several weeks because most of the time goes into rebuilding flows, authenticating your sending domain and moving traffic across gradually. A small store with a welcome series, an abandoned cart flow and a post-purchase flow can have the core flows live within a couple of weeks of focused work. A larger brand with many segments, several signup forms and a library of templates will take longer, and rushing it is where problems appear. Plan the work in this order: clean and import the list, connect the store, set up sending authentication, build the three or four flows closest to revenue, send a first campaign to your most engaged contacts, and only then retire the old automations one at a time. Build in an overlap period where both tools stay live, because that overlap is what lets you compare results and roll back a single flow if something looks wrong. Timelines vary with list size, store platform and how much content needs rewriting, so treat any fixed number you read as a rough guide."
+  - question: "Do Mailchimp automations, templates and reports transfer to Klaviyo?"
+    answer: "Contacts and their subscription status transfer through a file export and import, but automations, templates and campaign reports generally do not arrive as working assets. Treat each one differently. For automations, write down the trigger, the delay, the content and the goal of every active one, then rebuild the ones that still earn their place as Klaviyo flows. For templates, save a copy of your best designs and recreate them with a reusable base layout in Klaviyo, since a straight copy of old markup often brings unneeded complexity. For reports, export what you want to keep before you cancel anything, because historic open, click and revenue figures stay in Mailchimp. Be careful about assuming your old open data means much anyway. Our guide on whether you can trust open rate data explains why Apple Mail Privacy Protection made opens a weak signal for many lists. Labels and export options differ by plan and version in both tools, so check what your own account offers before you plan around it."
+  - question: "Do you need to warm up your sending after moving from Mailchimp to Klaviyo?"
+    answer: "You should ramp up gradually rather than mailing your whole list on the first day, even if your list is healthy. Mailbox providers judge your sending based on the domain and the pattern of your mail, and a sudden jump in volume from a newly configured setup can look unusual. Start by authenticating your sending domain in Klaviyo and following the platform's own guidance on sending setup. Then send your first campaigns to your most engaged contacts, such as recent purchasers and people who clicked lately, and widen the audience over a couple of weeks while you watch bounces, spam complaints and unsubscribes. If anything climbs, pause the expansion and find out why before sending to colder contacts. If you are keeping the same sending domain, you carry over your existing reputation, but you still need valid authentication records for the new platform, and the DNS details are worth confirming with whoever manages your domain. If you are also changing the domain, treat that as its own careful project."
+---
+
+A Mailchimp to Klaviyo migration is a rebuild with a controlled handover, and the list export is the smallest part of it. Contacts move across in an afternoon. The flows, the sending reputation and the revenue they protect take longer, and most of the damage in a switch comes from moving too much on a single day.
+
+Below we cover what moves, what gets rebuilt, how to set up sending, and how to cut over one flow at a time so you can see what is working.
+
+## What Moves In A Mailchimp To Klaviyo Migration
+
+Your contacts and their consent status move across, and almost everything else gets rebuilt. A file export carries email addresses, profile fields and tags. Automations, templates and campaign reports do not arrive as working assets. Export options and labels vary by plan and version in both tools, so check what your own account offers.
+
+A useful split is to sort everything into three piles. Move the subscribed contacts, the suppression list, the profile fields you will really use, and the consent source and date where you have them. Save but do not import the campaign reports, old engagement history and a copy of each template. Rebuild every automation, every signup form and every template from scratch.
+
+## Export And Clean The List Before You Import It
+
+Import only people you can show gave consent, and bring your suppressions with you. Export subscribed contacts separately from unsubscribed and cleaned ones. Import the subscribed group as your active list, then import the others as suppressed so a future form or integration cannot quietly resubscribe them. The import screen asks you to confirm permission, and the exact wording varies, so read it before you click through.
+
+Next, decide what to do with tags and groups. Mailchimp tags often hold acquisition source or product interest. Turn the ones you will actually segment on into profile properties and leave the rest behind. Hundreds of old tags create clutter that nobody maintains.
+
+A migration is also a natural moment to look hard at contacts who have not engaged in a long time. They are the riskiest part of any import, because a cold segment can pull down your results from the first send. Pick a window that fits your product's purchase cycle, and keep the long-inactive group out of the first sends.
+
+## Rebuild Flows From Purchase Data
+
+Connect your store to Klaviyo before you build anything, so flows can draw on the order history it syncs in. What gets pulled in depends on your store platform, so confirm it for yours. With purchase data in place, you can segment on real behavior from day one.
+
+Then list every active Mailchimp automation with its trigger, delay and goal, and decide which still earn their place. Start with the welcome series, the abandoned cart flow and the post-purchase flow, since they sit closest to revenue. Our [Klaviyo email flows guide](/blog/klaviyo-email-flows-guide) covers the full set and the order to build them in.
+
+Resist the urge to copy the old design step for step. Triggers and branching work differently between the two tools, so a like-for-like copy often carries over limits that Klaviyo does not have. Use the migration to fix what you already knew was weak.
+
+## Set Up Sending Before You Send
+
+Authenticate your sending domain in Klaviyo and send from an address on a domain you control. If you keep the same domain, your existing reputation carries over, but both platforms may need valid records while they overlap. Confirm the DNS details with whoever manages your domain rather than editing records blind. If you are changing the domain as well, read our guide on [changing your sending domain without hurting deliverability](/blog/changing-sending-domain-deliverability) first and treat it as a second project.
+
+Then ramp up. Send your first campaigns to your most engaged contacts, widen the audience over a couple of weeks, and watch bounces, complaints and unsubscribes at each step. If a number climbs, pause the expansion and find out why.
+
+## Run Both Tools In Parallel, Then Cut Over
+
+Keep Mailchimp live while you move, and switch one flow at a time. Turn off the old automation on the same day the new Klaviyo flow goes live, so nobody receives both. Compare each flow with its predecessor on revenue per recipient rather than opens, and read the result against your store's own revenue figures, because the two tools count attribution differently.
+
+Cancel Mailchimp only after you have saved every report, export and template you want, and after you have confirmed that no automation is still running there. Deleting an account early is the one mistake you cannot undo.
+
+## The Mistakes That Cost The Most
+
+Importing unsubscribed and cleaned contacts as active is the costliest, because it mails people who asked to stop. Mailing the full list on the first day from a new setup is the next, since it puts your reputation at risk before it has any history on the new platform. Switching every flow in one weekend comes third, because you lose the ability to tell which change helped and which hurt.
+
+If you would like a second pair of hands on the move, [book a free audit](/#contact) and we will map what to move, rebuild and retire before you touch a single record.
