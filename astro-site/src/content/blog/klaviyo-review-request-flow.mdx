@@ -1,0 +1,60 @@
+---
+title: "Klaviyo Review Request Flow: Who To Ask, When, And Who To Leave Out | OpenRateLab"
+description: "A Klaviyo review request flow asks customers for reviews after delivery. Here is who to ask, when to send, who to leave out and how to measure it."
+category: "KLAVIYO / FLOWS"
+excerpt: "Most review emails go to everyone, including the customer whose parcel arrived damaged. Here is how to build a Klaviyo review request flow that knows who not to ask."
+readTime: "6 MIN READ"
+datePublished: 2026-12-28
+dateModified: 2026-12-28
+faq:
+  - question: "How long after delivery should a review request go out in Klaviyo?"
+    answer: "Send it after the customer has had enough time with the product to form an opinion, and count that time from delivery. The right gap depends on what you sell. A scarf or a mug shows its value almost at once, so a few days after delivery can work. A supplement, a skincare product or anything with a visible result needs weeks before a review means something. Start with your own product knowledge, such as how long one unit takes to show a result, and write that down as your first guess. Then check your reviews. If many are about packaging and shipping speed, you are asking too early. If your response rate is very low and the replies you do get are thin, you may be asking too late. Where your store integration offers a delivered event, trigger on it instead of the order date, because shipping times vary and an order-based timer will land at the wrong moment for some customers. Event names and availability depend on your store platform and your Klaviyo version, so check what your integration sends. Adjust the delay one product group at a time rather than for the whole catalog."
+  - question: "Is it allowed to offer a discount in exchange for a review?"
+    answer: "The safe answer is to check the rules before you do. Review platforms and consumer protection bodies in many markets restrict paying for reviews, and they pay particular attention to rewards that depend on the review being positive. A reward offered only for a five star review is the clearest example of what to avoid. Even a reward offered for any review can fall under rules that require the reviewer to disclose it, and the details differ by country and by review platform. We are not lawyers, so confirm the position for your market and for the review tool you use before you add any incentive. There is a practical argument for leaving incentives out too. A plain, polite request from a brand the customer already likes tends to produce honest reviews, and honest reviews are the ones that help future buyers trust you. If you do want to test an incentive, keep it separate from the rating, tell reviewers to disclose it where the rules require, and compare the result with a plain version on review volume and review quality together."
+  - question: "How many emails should a review request flow contain?"
+    answer: "One request and at most one reminder is enough for most stores. The first email asks for the review and makes the action easy, ideally a link straight to the review form for the exact product the customer bought. The reminder goes to people who have not reviewed after several days, and it should offer a different angle rather than repeat the first email. For example, the first message can ask how the product is working out, and the reminder can say that a short review helps other shoppers choose. After that, stop. A third email in a row feels like pressure, and it can raise unsubscribes and spam complaints, which cost you more than the extra review is worth. Add a filter so anyone who has already left a review, or who has been asked in the last few weeks for another order, is skipped. Where a customer bought several items, decide in advance whether to ask about one product or send a single email listing them, so the same person does not get a separate request for every line item."
+---
+
+A Klaviyo review request flow is an automation that emails customers after delivery and asks them to review what they bought. It sounds like the simplest flow in the account, and most brands build it as one email on a timer. That version asks everyone, including the customer whose parcel arrived damaged and the one who just returned the item.
+
+Below we cover when to trigger the flow, who to leave out, what the email should ask for, how many emails to send, and how to tell whether the flow is working.
+
+## Why A Klaviyo Review Request Flow Needs Its Own Build
+
+A review request is a favour you ask of a customer, so the flow needs its own trigger, exclusions and measurement. Our guide to [post-purchase flows in Klaviyo](/blog/klaviyo-post-purchase-flow) places the review email inside the wider sequence after an order. That works as a first version. Once reviews matter to your conversion rate, the request deserves a separate flow so you can change its timing and filters without touching the thank-you and usage emails around it.
+
+A separate flow also makes the results readable. You can see how many requests went out, how many turned into reviews and how many customers unsubscribed, all in one place.
+
+## Trigger The Flow On Delivery
+
+Start the clock when the product arrives, and set the delay by how long it takes to show its value. An order date tells you nothing about when the parcel landed, and shipping times differ by region and carrier. If your store integration sends a delivered or fulfilled event, use it as the trigger. Event names and availability depend on your platform and your Klaviyo version, so check what your own integration sends before you plan the flow.
+
+Then pick the delay by product. Something simple can be reviewed within days. Something that needs weeks of use should wait. If you sell both, build separate branches rather than one timer for the whole catalog.
+
+## Who To Leave Out Of The Flow
+
+Exclude anyone who has a reason not to be asked, because the wrong request at the wrong moment damages the relationship. Build the filter into the flow itself so it does not depend on someone remembering.
+
+The groups to skip in most stores are customers whose order was returned or refunded, customers with an open support conversation, customers who already reviewed that product, and customers who received a review request within the last few weeks. Whether you can read each of these from Klaviyo depends on what your store and support tools send to it, so check which events and properties actually arrive. Where a signal is missing, fix the data feed first or accept that this exclusion will be approximate.
+
+A [segment you maintain deliberately](/blog/klaviyo-segmentation-strategy) is the cleanest way to hold these rules, and it can feed the flow filter and your campaigns at the same time.
+
+## What The Review Email Should Ask For
+
+Ask for one thing about one product, and make it a single click away. Link to the review form for the exact item they bought, show the product image, and keep the copy short. A paragraph about your brand story does not help the customer finish the task.
+
+Avoid steering only happy customers to a public review page. Sending satisfied people to the public form and unhappy people to a private one can break the rules of review platforms and consumer protection bodies in many markets, so check the position for your market and your review tool before you set up any routing. The same goes for incentives. A reward tied to a positive rating is the clearest thing to avoid, and a reward for any review may need disclosure. Honest, mixed reviews also make the positive ones more believable.
+
+## Send One Request And One Reminder
+
+One request and at most one reminder is enough for most stores. The reminder should go only to people who have not reviewed, and it should take a different angle from the first email. Then stop. A longer sequence raises unsubscribes and spam complaints, and those cost more than a review is worth.
+
+Decide how to handle orders with several items. You can ask about the main product only, or send one email that lists each item. Either is fine. A separate request for every line is the version to avoid, because the customer will treat all of them as noise.
+
+## How To Tell Whether The Flow Is Working
+
+Judge the flow on reviews collected and on revenue, and read open rate last. Track the share of delivered orders that become a review, the quality of what comes back, and the unsubscribe and complaint rate on the flow. Then compare revenue per recipient against a holdout, or against the period before launch, to see whether the customers who were asked go on to buy again at a different rate. Attribution settings vary, so read the figures alongside your store's own numbers.
+
+Change one thing at a time, such as the delay or the subject line, and let each test run long enough to collect a real number of reviews before you judge it.
+
+If your review flow, or the flows around it, need a second look, [book a free audit](/#contact) and we will go through the triggers, filters and results with you.
