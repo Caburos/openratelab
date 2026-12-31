@@ -1,0 +1,56 @@
+---
+title: "Klaviyo Smart Sending: What It Skips And When To Turn It Off | OpenRateLab"
+description: "Klaviyo smart sending skips a message to anyone who recently got one. Here is what it skips, where it costs flow revenue and how to set it per message."
+category: "KLAVIYO / DELIVERABILITY"
+excerpt: "Smart sending can drop a flow email without any error, and the message is not sent later. Here is how Klaviyo smart sending works, where it costs revenue and how to set it."
+readTime: "6 MIN READ"
+datePublished: 2026-12-31
+dateModified: 2026-12-31
+faq:
+  - question: "Does Klaviyo smart sending delay a message or skip it?"
+    answer: "Smart sending skips the message for that profile, and a skipped message is not sent later. This is the part that surprises most people, because the word smart suggests the platform will find a better moment. It does not. If a profile received a message inside your smart sending window and the email you are about to send has the setting on, that profile is left out of that send. In a campaign, the person simply does not get that campaign. In a flow, the profile skips that email and moves on to the next step, so the message that mattered may never arrive at all. The exact window length and the way it is described vary by Klaviyo version and account settings, so check the current help pages and your own account for the number that applies to you. The practical point is that skipping has a cost whenever the skipped message was one you wanted delivered, such as an abandoned cart email or a back in stock alert. Treat smart sending as a trade between sender reputation and coverage, and decide that trade message by message instead of leaving the default in place everywhere."
+  - question: "Should smart sending be on for flow emails?"
+    answer: "It depends on what the flow email is for, so decide it per message. For promotional flow emails, such as a later email in a welcome series or a win-back sequence, leaving it on is usually reasonable, because a profile who just received another promotion does not need a further one within hours. For messages a customer is waiting for or that depend on timing, such as an order confirmation, a shipping update, a back in stock alert or an abandoned cart reminder, many brands turn it off, because a skipped message can lose a sale or leave a customer without information they expected. Settings and labels differ by Klaviyo version, so open the email's own settings and read the current help pages for the exact wording. Whatever you choose, write down which messages have it on and why, and recheck after you add a new flow, because a new flow can overlap with campaigns that were safe before. After a change, compare revenue per recipient and unsubscribe rate over a full period before you decide the change was right."
+  - question: "How can I see what smart sending skipped?"
+    answer: "Start with the reports for the message in question and look for a count of skipped or excluded profiles next to the delivered and bounced counts. Where this figure appears and what it is called vary by Klaviyo version, so look through the campaign report, the flow message report and the activity feed on a sample profile. A second method is to compare numbers. For a flow email, compare how many profiles entered the flow with how many received that email, and ask why the gap exists. Smart sending, filters, conditional splits and suppression can all explain a gap, so check them in turn. For a campaign, compare the audience size you chose with the number of recipients. If a sizeable share of a campaign audience was skipped, it usually means you sent several campaigns close together or that a flow sent to the same group in the same window. Test with a profile of your own: send a campaign, then trigger a flow email with smart sending on, and see what the profile's activity shows. Keep notes so you can compare later results with the original numbers."
+---
+
+Klaviyo smart sending is a setting that skips a message to a profile who has recently received another one. A skipped message is dropped for that profile and is not sent later. That makes it a useful guard against over-mailing, and a quiet source of lost revenue when it sits on the wrong email.
+
+Below we cover what Klaviyo smart sending does, where it costs flow revenue, which messages should keep it on, and how to check what it skipped. Klaviyo labels, defaults and window lengths vary by version and account, so confirm the details in your own account and in Klaviyo's current help pages.
+
+## What Klaviyo Smart Sending Does
+
+Klaviyo smart sending skips a send to a profile who received a message from you within a set window, and it does this per email. When the setting is on for an email and the profile is inside the window, that profile is left out of that send.
+
+Two details matter. The first is that the setting belongs to the individual email, so one flow can have it on for some emails and off for others. The second is that skipping is final for that message. In a campaign the profile does not get the campaign. In a flow the profile skips the email and carries on to the next step.
+
+The default window is a number you can look up in your account, and it applies across everything you send with the setting on, so a campaign and a flow email can count against each other.
+
+## Where Smart Sending Costs You Revenue
+
+Smart sending costs revenue when it skips a message a customer was waiting for. The clearest case is a campaign that goes out on the same day a profile triggers a flow. If the profile opens the campaign in the morning and abandons a cart that afternoon, a flow email with smart sending on can be skipped, and the reminder never arrives.
+
+The same thing happens in other flows. A welcome email can be skipped because a signup was followed by a campaign. A back in stock alert, a review request or a post-purchase email can go the same way. None of it produces an error, which is why it goes unnoticed. The flow looks live, and the entry counts look healthy, while the number of delivered messages falls short.
+
+## Which Messages Should Keep Smart Sending On
+
+Promotional messages should usually keep it on. A profile who received a sale campaign this morning gains little from a second promotion this afternoon, and sending it risks complaints and unsubscribes that hurt the sender reputation behind every later email. This applies to most campaigns and to promotional flow emails, such as later steps in a welcome or win-back sequence.
+
+Messages a customer asked for or expects deserve a separate decision. An order confirmation, a shipping update, a back in stock alert and an abandoned cart reminder are tied to something the customer just did. Many brands turn smart sending off for these, because a skipped message costs a sale or leaves a question unanswered. Whether a given message counts as service or promotion is partly a legal question, so follow your own legal guidance and Klaviyo's current policies.
+
+Keep the number of emails a profile receives in view as well. Turning smart sending off on several flows does nothing to reduce how many messages one person gets, and our piece on [how often to send marketing emails](/blog/how-often-to-send-marketing-emails) covers how to set that ceiling on purpose.
+
+## How To Find Out What Smart Sending Skipped
+
+Look at the numbers around delivery for the message in question. Reports for a campaign or flow message usually show delivered, bounced and sometimes skipped or excluded counts, and where they sit varies by Klaviyo version. For a flow email, compare the number of profiles who entered the flow with the number who received that email, then work through the usual reasons for a gap, which we list in our guide to an [abandoned cart flow not triggering](/blog/abandoned-cart-flow-not-triggering).
+
+Then test with a profile of your own. Send a campaign, trigger a flow email with the setting on, and read that profile's activity. You will see whether the message went out, and you will have a sample you can show a colleague.
+
+## Set Klaviyo Smart Sending Per Message
+
+Change one setting at a time and give it a full period before you judge it. Start with the flow emails a customer is waiting for, turn smart sending off there, and compare revenue per recipient, unsubscribe rate and spam complaints with the previous period. If the numbers improve and complaints stay flat, keep the change. If complaints rise, the overlap with campaigns is the next thing to fix.
+
+Write down which messages have it on and why, and revisit the list whenever you add a flow or change the campaign calendar. Smart sending is easy to forget because it works silently, and that quiet is exactly why it deserves a record.
+
+If you suspect your flows are being skipped and want a second look, [book a free audit](/#contact) and we will go through the settings, the reports and the revenue per recipient with you.
