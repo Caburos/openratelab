@@ -1,0 +1,82 @@
+---
+title: "Klaviyo UTM Tracking: How To Set It Up So GA4 Counts Email As Email | OpenRateLab"
+description: "Klaviyo UTM tracking can send email visits to the wrong GA4 channel. Here is the setting to check, a naming pattern to use and how to test it."
+category: "KLAVIYO / REPORTING"
+excerpt: "One old default can push your email visits into Unassigned in GA4. Here is how to find it, fix it and name your links so reports stay readable."
+readTime: "6 MIN READ"
+datePublished: 2027-01-02
+dateModified: 2027-01-02
+faq:
+  - question: "Why does Klaviyo traffic show as Unassigned in GA4?"
+    answer: "GA4 sorts each session into a channel by reading its source and medium, and a session lands in Unassigned when no channel rule fits. The Email rule looks for email, e-mail, e_mail or \"e mail\" in the source or the medium. If your Klaviyo links carry a source of Klaviyo and a medium of campaign or flow, neither value fits that rule. Those two mediums were Klaviyo's defaults until June 2, 2025, and accounts that had customized and saved their settings before that date keep the old values. Open the UTM tracking page in your account settings and read the medium for campaigns and for flows. Switching both to the message type option makes email links carry email and SMS links carry sms. Then look for individual messages with custom parameters, since those ignore the account setting. The correction applies to sessions from future sends, so history in GA4 keeps its old label. Add a note with the date of the change, otherwise the sudden rise in the Email line will look like growth when someone reads the report later."
+  - question: "Does turning on UTM tracking in Klaviyo update existing flows?"
+    answer: "It does not switch tagging on for flow messages where it is currently disabled. According to Klaviyo's documentation, the automatic setting applies to new campaigns and new flow messages, so a welcome series built before you changed it can keep sending untagged links. Messages that already use the account defaults will pick up changed values on future sends, while messages with their own custom parameters keep those. That leaves three groups to check: messages with tagging off, messages with custom values, and messages that follow the account. Go through your live flows one message at a time, open the settings for each email and SMS, and confirm which group it belongs to. Start with the flows that send the most, usually the welcome series and the cart and browse flows, because they account for most of the sessions you are missing. Keep a short list of what you changed and when. Labels and menu positions vary by version, so use the help center if a setting is somewhere other than where you expect it."
+  - question: "What should utm_campaign be for Klaviyo emails?"
+    answer: "Use a name that a person outside the email team could understand six months from now. Klaviyo can fill the value from the campaign name or the flow details, which saves typing and removes one source of errors, but it means your internal naming becomes your reporting. A campaign called \"Copy of Tuesday v2 FINAL\" will appear in GA4 under exactly that label. We suggest a fixed order: date, topic, then audience, in lowercase with hyphens, such as 2027-01-15-winter-restock-vip. The date first keeps the report in order, and the audience at the end lets you compare segments for the same topic. Flows do not need a date, because they run continuously, so a stable name such as welcome-series works better. Google treats parameter values as case sensitive, which means Winter-Restock and winter-restock become two rows. Keep customer details out of the name and out of every other parameter, because these values are visible in the address bar and get stored in your analytics."
+---
+
+Klaviyo UTM tracking adds tags to the links in your emails so GA4 knows which visits came from email. When one of those tags carries the wrong word, GA4 files the visit somewhere else, and email looks smaller in your channel report than it is.
+
+The usual culprit is a setting that was saved years ago. Below we cover what the tags do, which value breaks the Email line in GA4, how to name campaigns, and how to confirm the result with a real click. Labels vary by version, so check Klaviyo's help center if a menu has moved.
+
+## What Klaviyo UTM Tracking Does
+
+Klaviyo UTM tracking appends short labels to each web link in a message when it sends. Your analytics tool reads those labels when the visitor lands on the store. Three of them do most of the work:
+
+- **utm_source** says who sent the visit. Klaviyo's default is its own name.
+- **utm_medium** says what type of channel it was, such as email or sms.
+- **utm_campaign** says which send or flow the link belonged to.
+
+Google recommends using all three every time, and a missing one appears as "(not set)" in reports. In Klaviyo, source and medium are required once tagging is on, while the campaign value is optional. We would always include it, because without it you can see that email brought visits and have no idea which email did.
+
+These tags feed GA4 and similar tools. Klaviyo's own revenue attribution is a separate system, so cleaning up tags will change your GA4 channel report and leave the revenue figures in Klaviyo alone.
+
+## Why GA4 May Not Count Your Email As Email
+
+GA4 puts a visit in its Email channel when the source or the medium is a form of the word email: email, e-mail, e_mail or "e mail". Any other value fails that rule.
+
+Until June 2, 2025, Klaviyo's default medium was "campaign" for campaigns and "flow" for flows. The default is now the message type, which gives email links a medium of email and SMS links a medium of sms. Accounts that had customized and saved their UTM settings before that date keep the old values.
+
+So an established account can be tagging every link and still have its visits show up as Unassigned. The tags work, and the word inside them does not match what GA4 looks for.
+
+To check, open your account settings, find UTM tracking, and read the medium for campaigns and for flows separately. If you see campaign or flow there, change both to the message type option. SMS benefits too, since GA4 has its own SMS channel that looks for sms.
+
+You lose nothing by giving up the old words. The campaign name already tells you whether a visit came from a flow or a one-off send, provided you name things clearly.
+
+## A Naming Pattern For Klaviyo UTM Tracking
+
+Pick one pattern, write it in lowercase, and use it everywhere. Google treats tag values as case sensitive, so "Winter-Sale" and "winter-sale" split into two rows that someone has to add up by hand.
+
+A simple pattern that holds up:
+
+1. **Campaigns:** date, topic, audience. For example, 2027-01-15-winter-restock-vip.
+2. **Flows:** a stable name with no date, such as welcome-series or abandoned-cart.
+3. **Source and medium:** set once at account level, then left alone.
+
+If the campaign tag is filled from the campaign name, that name becomes a label in your reports. Agree on it in the brief, before anyone builds the email. Our [email production workflow](/blog/email-production-workflow) shows where a check like this fits.
+
+Keep personal details out of every tag. The values sit in the address bar, they are saved by analytics tools, and people share links.
+
+## Turn It On For Messages That Already Exist
+
+Switching on automatic tagging at account level covers new campaigns and new flow messages. Messages that already exist with tagging turned off stay off, which is how a brand ends up with tagged campaigns and an untagged welcome series.
+
+Go through live flows message by message and look for three things:
+
+- **Tagging is off.** Turn it on in that message's settings.
+- **Custom values are in use.** These override the account defaults, so an old medium can survive there after you fix the main setting.
+- **Click tracking is disabled on a link.** Klaviyo leaves those links untagged.
+
+Also look for links where someone typed tags by hand into the URL. Running manual and automatic tags on the same link invites confusion, so choose one method. We prefer the automatic one, because nobody has to remember it on a busy send day.
+
+## Check It With A Real Click
+
+Send a live message to a small internal segment, click through, and read the address bar on the landing page. You should see source, medium and campaign with the values you expect. Do it for one campaign email, one flow email and one SMS, since each can carry different settings.
+
+If the tags are missing on arrival, a redirect on your site may be dropping them. Test the final page address directly, without the redirect, to confirm.
+
+Then open GA4 over the next few days and look at sessions by source and medium. The Email line should pick up visits that previously sat in Unassigned. Mark the date of the change in your reporting notes, because that rise is a labelling correction. The store did not suddenly get more email traffic.
+
+Expect GA4 and Klaviyo to disagree on revenue even with perfect tags, since each one counts orders differently. Our guide on [why Klaviyo revenue doesn't match Shopify](/blog/klaviyo-revenue-doesnt-match-shopify) explains the gap and how to read it each month.
+
+If you are unsure whether your reports give email proper credit, [book a free audit](/#contact) and we will check your tracking settings along with your flows.
